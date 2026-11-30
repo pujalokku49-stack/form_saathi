@@ -48,3 +48,10 @@ cd frontend
 npm run build
 npm run lint
 ```
+
+## Deployment
+
+- Deploy the backend on Render using `render.yaml`.
+- Deploy the repository root on Vercel using `vercel.json`.
+- Set `VITE_API_URL` in Vercel to the deployed Render API base, for example `https://form-saathi-api.onrender.com/api`.
+- Set `FORMSAATHI_CORS_ORIGINS` on Render to the Vercel site origin, for example `https://form-saathi.vercel.app`.
